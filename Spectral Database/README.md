@@ -23,9 +23,8 @@ The HTML file is organized with an **interactive table of contents**:
 The HTML files are meant for **visual comparison and inspection only**.  
 They do **not** include raw machine-readable spectral arrays.  
 
-If you are interested in raw numerical datasets, please contact:  
-[Valentina Sierra](mailto:v.sierrajimenez@wsu.edu) <br>
+If you are interested in raw numerical datasets or any other information, please contact:  
+[Valentina Sierra](mailto:valentinasierrajimenez@hotmail.com) <br>
 
 ## Citation
-If you use this database, please cite:  
 Sierra-Jimenez, V., Chejne, F., & Garcia-Perez, M. (2025). First principles and neural network-driven biochar spectral database: Raman, XPS, IR, and NMR. FlatChem, 100960. https://doi.org/10.1016/j.flatc.2025.100960
