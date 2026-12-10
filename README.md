@@ -1,4 +1,6 @@
 # Biochar Atomistic Models
+UPDATE 2026: This code is being improved as part of CharMap(https://www.valentinasierrajimenez.com/charmap). A new version will be released soon, as well as molecular models of different biochar structures with their corresponding parameters to be used in LAMMPS.
+
 This README/User Guide provides information about Biochar Atomistic Builder, a program that converts characterization data into 3D large-scale molecular representations of biochar.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12160319.svg)](https://doi.org/10.5281/zenodo.12160319)
